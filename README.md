@@ -2,7 +2,7 @@
 
 **Decides which containers are worth opening when shipping every unit isn’t, and re-checks every plan independently.**
 
-[Read the case study](https://h-yang-26.github.io/projects/inventory-shipping-optimization-lab/) · [How this was built](#how-this-was-built) · [Portfolio](https://h-yang-26.github.io/)
+[Read the case study](https://h-yang.dev/projects/inventory-shipping-optimization-lab/) · [How this was built](#how-this-was-built) · [Portfolio](https://h-yang.dev/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/scenario-results-dark.svg">
@@ -200,7 +200,7 @@ every possible CBC hang's cause. Timing-sensitive probes were conducted during i
 
 ## How this was built
 
-All data in this project is fictional, and the results say nothing about my employer’s systems. The project was built independently of my employer: ChatGPT and Claude helped with design and planning, Codex and Claude Code did the technical work under my direction, and I made the judgment calls and approved the results. [How these were built](https://h-yang-26.github.io/how-these-were-built/) on the portfolio site explains who decided what and how the results were checked.
+All data in this project is fictional, and the results say nothing about any employer’s or client’s systems. The project was built independently: ChatGPT and Claude helped with design and planning, Codex and Claude Code did the technical work under my direction, and I made the judgment calls and approved the results. [How these were built](https://h-yang.dev/how-these-were-built/) on the portfolio site explains who decided what and how the results were checked.
 
 ## Attribution and licenses
 
